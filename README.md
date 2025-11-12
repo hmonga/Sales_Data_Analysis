@@ -91,5 +91,3 @@ The project generates:
 - Best product by region CSV file (Best_product.csv)
 - Predictive model with coefficients and intercept
 - Sales predictions for various product-region combinations
-
-
