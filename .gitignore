@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data files (if you want to keep CSV private, uncomment next line)
+# *.csv
+
+# Output files (optional - you may want to commit these)
+# *.png
+# *.jpg
+# Best_product.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
